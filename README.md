@@ -1,4 +1,3 @@
-# Inventory-order-management-db
 # Inventory & Order Management System
 
 ## Project Overview
